@@ -37,7 +37,7 @@ Only **two tiny SCO fixes** were needed — see [The two fixes](#the-two-fixes).
 
 ## Install
 
-> **Fresh SCO box?** Install [curl with TLS](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+> **Fresh SCO box?** Install [curl with TLS](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
 > first — that's the only file that needs `scp`. After that everything,
 > including this, fetches over HTTPS from GitHub.
 
@@ -48,7 +48,7 @@ fixed install path. Just drop it on `PATH`:
 
 ```sh
 # On the SCO box (needs curl 7.88.1 installed — see curl-sco):
-/usr/local/bin/curl -LO https://github.com/tachytelic/Ghostscript-9.06-for-SCO-OpenServer-5/releases/download/v1.0.0/gs
+/usr/local/bin/curl -LO https://github.com/scoexpert/Ghostscript-9.06-for-SCO-OpenServer-5/releases/download/v1.0.0/gs
 chmod +x gs
 mv gs /usr/local/bin/gs
 gs --version
@@ -74,7 +74,7 @@ gs -q -dNOPAUSE -dBATCH -sDEVICE=txtwrite -o - document.pdf   # extract text
 
 ### Printing PostScript/PDF — including to non-PostScript printers
 
-This pairs naturally with [a2ps for SCO](https://github.com/tachytelic/a2ps-4.14-for-SCO-OpenServer-5).
+This pairs naturally with [a2ps for SCO](https://github.com/scoexpert/a2ps-4.14-for-SCO-OpenServer-5).
 a2ps turns text/source into PostScript; Ghostscript covers the two cases
 a2ps alone can't:
 
@@ -170,9 +170,9 @@ The build script in this repo is released under the MIT license — see
 
 ## See also
 
-- [a2ps 4.14 for SCO](https://github.com/tachytelic/a2ps-4.14-for-SCO-OpenServer-5)
+- [a2ps 4.14 for SCO](https://github.com/scoexpert/a2ps-4.14-for-SCO-OpenServer-5)
   — text/source → PostScript; the natural front-end to Ghostscript here.
-- [curl 7.88.1 for SCO](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+- [curl 7.88.1 for SCO](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
   — the first install on a fresh SCO box.
 - [More SCO OpenServer 5 binaries](https://scoexpert.com/guides/sco-openserver-5-binaries/)
   — the hub.
